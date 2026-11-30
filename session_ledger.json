@@ -1,7 +1,24 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "27-11-2026 10:42:05(GMT-04:00)",
+  "updated_at": "30-11-2026 15:16:01(GMT-04:00)",
   "shards": [
+    {
+      "shard_id": "72a556ad_30112026151601_42efd8",
+      "machine_name": "('servido', '72a556ad')",
+      "machine_id": "72a556ad",
+      "mode": "session-end",
+      "last_sync": "30-11-2026 15:16:01(GMT-04:00)",
+      "task": "Auditoria Pré-Bootstrap pós-Spec 009 do vitalia-kit (HEAD 74307e0), análise de fluxos críticos e reorganização canônica de vitalia-docs/docs/",
+      "steps": [
+        "Auditoria completa de vitalia-kit HEAD 74307e0 (pytest 244 passed, layer_compiler 68/68, header_stamp 379/379, 34 TOMLs, 25 GPs, 14 focos legados e Matriz de Decisão de 30 itens)",
+        "Mapeamento ponta a ponta de sdd_ambiguity_scorer.py e grounding_domain_updater.py (campos fantasmas, regra de alinhamento e proposta determinística) — manutenção estacionada pós-Spec 010",
+        "Conferência de DM-05 (GuardianContextV2._load_session_context e verificação de machine_id em shards) e suporte a .md em sensor_path_hygiene.py",
+        "Sincronização de CONTRATOS_WORKFLOWS_SDD.md, remoção de JSONs hardcoded e internals de prompts, e criação de insumos-documentacao-scripts-prompts.md",
+        "Consolidação de HISTORICO_EVOLUCAO_SPECS_E_DEFEITOS.md, CONTRATOS_ESTADO_ATUAL_KIT.md (6.108 linhas) e PLANO_ANCORA_CORRECOES_VITALIA_KIT.md, com limpeza dos arquivos antigos em vitalia-docs/docs/"
+      ],
+      "next_step": "No próximo turno no repositório vitalia-kit, executar a Fase 1 de vitalia-docs/docs/PLANO_ANCORA_CORRECOES_VITALIA_KIT.md (corrigir GuardianContextV2._load_session_context(), cmd_consolidate, sensor_path_hygiene.py com .md e ajustes de CLI/placeholders) e em seguida conduzir a Fase 2 (Spec 010 + bash kit-bootstrap.sh) para atualizar ~/.vitalia-kit/.",
+      "status": "completed"
+    },
     {
       "shard_id": "72a556ad_27112026104205_d2e0a1",
       "machine_name": "('servido', '72a556ad')",
