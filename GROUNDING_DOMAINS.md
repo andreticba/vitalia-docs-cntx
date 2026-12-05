@@ -1,5 +1,5 @@
-<!-- GROUNDING_DOMAINS.md | Vitalia Kit v0.0.1 | 03-12-2026 15:27(GMT-04:00) -->
-**GROUNDING_DOMAINS.md | Vitalia Kit v0.0.1 | 03-12-2026 15:27(GMT-04:00)**
+<!-- GROUNDING_DOMAINS.md | Vitalia Kit v0.0.1 | 05-12-2026 10:07(GMT-04:00) -->
+**GROUNDING_DOMAINS.md | Vitalia Kit v0.0.1 | 05-12-2026 10:07(GMT-04:00)**
 
 # 🛡️ Domínios de Grounding (P03)
 
@@ -40,6 +40,7 @@
   - https://www.w3.org/TR/prov-o/ (normative_standard)
 - **`design_patterns`** (global):
   - https://refactoring.guru/design-patterns (community_reference)
+  - https://martinfowler.com/ (community_reference)
 - **`clinical_safety`** (domain_overlay):
   - https://www.who.int/publications (normative_standard)
 - **`regulations_compliance`** (domain_overlay):
@@ -51,18 +52,27 @@
   - https://aistudio.google.com/ (official_vendor)
   - https://platform.claude.com/ (official_vendor)
   - https://developers.openai.com/ (official_vendor)
+  - https://huggingface.co/docs (official_vendor)
+  - https://docs.langchain.com/ (official_vendor)
 - **`web_frameworks`** (domain_overlay):
   - https://docs.djangoproject.com/en/stable/ (official_vendor)
   - https://nextjs.org/docs (official_vendor)
+  - https://fastapi.tiangolo.com/ (official_vendor)
+  - https://vuejs.org/ (official_vendor)
 - **`javascript_ecosystem`** (domain_overlay):
   - https://react.dev/ (official_vendor)
   - https://www.typescriptlang.org/docs/ (official_vendor)
+  - https://nodejs.org/docs/latest/api/ (official_vendor)
+  - https://docs.npmjs.com/ (official_vendor)
 - **`devops_ci`** (domain_overlay):
   - https://docs.github.com/en/actions (official_vendor)
   - https://docs.docker.com/compose/ (official_vendor)
+  - https://developer.hashicorp.com/terraform/docs (official_vendor)
 - **`cloud_services`** (domain_overlay):
   - https://cloud.google.com/docs (official_vendor)
+  - https://docs.aws.amazon.com/ (official_vendor)
+  - https://learn.microsoft.com/en-us/azure/ (official_vendor)
 
 </details>
 
-*Projeção gerada em 03-12-2026 15:27(GMT-04:00) — Vitalia Kit v0.0.1*
+*Projeção gerada em 05-12-2026 10:07(GMT-04:00) — Vitalia Kit v0.0.1*

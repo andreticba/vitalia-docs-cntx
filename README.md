@@ -1,5 +1,5 @@
-<!-- README.md | Vitalia Kit v0.0.1 | 05-12-2026 10:06(GMT-04:00) -->
-**README.md | Vitalia Kit v0.0.1 | 05-12-2026 10:06(GMT-04:00)**
+<!-- README.md | Vitalia Kit v0.0.1 | 05-12-2026 10:07(GMT-04:00) -->
+**README.md | Vitalia Kit v0.0.1 | 05-12-2026 10:07(GMT-04:00)**
 
 # 🧠 Painel de Contexto — vitalia-docs
 
@@ -162,7 +162,7 @@ flowchart TD
 
 | Categoria | Itens Registrados |
 | :--- | :---: |
-| `context` | 20 |
+| `context` | 21 |
 | `handoffs` | 0 |
 | `diagnostics` | 0 |
 | `research` | 0 |
