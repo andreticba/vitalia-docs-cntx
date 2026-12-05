@@ -1,12 +1,12 @@
-<!-- README.md | Vitalia Kit v0.0.1 | 05-12-2026 10:07(GMT-04:00) -->
-**README.md | Vitalia Kit v0.0.1 | 05-12-2026 10:07(GMT-04:00)**
+<!-- README.md | Vitalia Kit v0.0.1 | 05-12-2026 13:04(GMT-04:00) -->
+**README.md | Vitalia Kit v0.0.1 | 05-12-2026 13:04(GMT-04:00)**
 
 # 🧠 Painel de Contexto — vitalia-docs
 
 ![Status](https://img.shields.io/badge/Status-Ativo-green?style=flat-square)
 ![Semáforo](https://img.shields.io/badge/Sem%C3%A1foro-Sincronizado-green?style=flat-square)
 ![Modo](https://img.shields.io/badge/Modo-dual--repo-blue?style=flat-square)
-![Sync](https://img.shields.io/badge/Sync-05--12--2026%2010%3A06%3A34%28GMT--04%3A00%29-informational?style=flat-square)
+![Sync](https://img.shields.io/badge/Sync-05--12--2026%2013%3A04%3A43%28GMT--04%3A00%29-informational?style=flat-square)
 ![Grounding](https://img.shields.io/badge/Grounding-OK-green?style=flat-square)
 
 > **Vitalia Kit v0.0.1 — Ledger de Memória Persistente e Orquestração Multi-Máquina.**  
@@ -21,22 +21,24 @@
 ```mermaid
 flowchart TD
     HUB["vitalia-docs (Session Ledger)"]
-    SHARD_1["servido — Auditoria pós-SDD Spec 010 no vitalia-kit, correçã"]
+    SHARD_1["servido — Auditoria integral da Spec 011 em vitalia-kit, hot"]
     HUB --> SHARD_1
-    SHARD_2["('servido', '72a556ad') — Auditoria Pré-Bootstrap pós-Spec 009 do vitalia-ki"]
+    SHARD_2["servido — Auditoria pós-SDD Spec 010 no vitalia-kit, correçã"]
     HUB --> SHARD_2
-    SHARD_3["('servido', '72a556ad') — Alinhamento plano_execucao_hotfix_spec008_spec009."]
+    SHARD_3["('servido', '72a556ad') — Auditoria Pré-Bootstrap pós-Spec 009 do vitalia-ki"]
     HUB --> SHARD_3
-    SHARD_4["('servido', '72a556ad') — Criação dos 10 novos schemas (#25-#34), pacotes de"]
+    SHARD_4["('servido', '72a556ad') — Alinhamento plano_execucao_hotfix_spec008_spec009."]
     HUB --> SHARD_4
-    SHARD_5["servido — Auditoria integral do kit ativo (34 workflows, 24 "]
+    SHARD_5["('servido', '72a556ad') — Criação dos 10 novos schemas (#25-#34), pacotes de"]
     HUB --> SHARD_5
-    SHARD_6["('servido', '72a556ad') — Validação Rodada 3 (Spec 007 / 48c9eac), teste 2x "]
+    SHARD_6["servido — Auditoria integral do kit ativo (34 workflows, 24 "]
     HUB --> SHARD_6
-    SHARD_7["72a556ad — Rodada 2 de testes do Vitalia Kit v0.0.1, análise "]
+    SHARD_7["('servido', '72a556ad') — Validação Rodada 3 (Spec 007 / 48c9eac), teste 2x "]
     HUB --> SHARD_7
-    SHARD_8["72a556ad — Auditoria de prontidão Turno 1 do Vitalia Kit v0.0"]
+    SHARD_8["72a556ad — Rodada 2 de testes do Vitalia Kit v0.0.1, análise "]
     HUB --> SHARD_8
+    SHARD_9["72a556ad — Auditoria de prontidão Turno 1 do Vitalia Kit v0.0"]
+    HUB --> SHARD_9
 ```
 
 </div>
@@ -57,6 +59,7 @@ flowchart TD
     </tr>
   </thead>
   <tbody>
+    <tr><td><code>servido</code> (72a556ad)</td><td>Auditoria integral da Spec 011 em vitalia-kit, hotfix de handoff reverso nos prompts e encadeamento da Fase 4 (Spec 012) em PLANO_ANCORA_CORRECOES_VITALIA_KIT.md</td><td align="center"><code>session-end</code></td><td align="center">completed</td><td>05-12-2026 13:04:43(GMT-04:00)</td><td>Executar bash kit-bootstrap.sh -y (T012) e commit da Spec 011 no repositório vitalia-kit para atualizar ~/.vitalia-kit/, instalar no novo projeto de teste via vitalia-install-project para validação em uso real e, após o teste, retomar a Fase 4 (Spec 012) em PLANO_ANCORA_CORRECOES_VITALIA_KIT.md.</td></tr>
     <tr><td><code>servido</code> (72a556ad)</td><td>Auditoria pós-SDD Spec 010 no vitalia-kit, correção de {{args}}/P12 e sensor_path_hygiene (.md), e consolidação completa da Fase 3 (Spec 011) no Plano Âncora</td><td align="center"><code>session-end</code></td><td align="center">completed</td><td>05-12-2026 10:06:34(GMT-04:00)</td><td>Concluir a revisão/convergência, commit e bash kit-bootstrap.sh da Spec 011 (specs/011-fechamento-determinismo-zero-legado) no repositório vitalia-kit (working tree sobre 957c163) e sincronizar projetos clientes via vitalia-install-project.</td></tr>
     <tr><td><code>('servido', '72a556ad')</code> (72a556ad)</td><td>Auditoria Pré-Bootstrap pós-Spec 009 do vitalia-kit (HEAD 74307e0), análise de fluxos críticos e reorganização canônica de vitalia-docs/docs/</td><td align="center"><code>session-end</code></td><td align="center">completed</td><td>30-11-2026 15:16:01(GMT-04:00)</td><td>No próximo turno no repositório vitalia-kit, executar a Fase 1 de vitalia-docs/docs/PLANO_ANCORA_CORRECOES_VITALIA_KIT.md (corrigir GuardianContextV2._load_session_context(), cmd_consolidate, sensor_path_hygiene.py com .md e ajustes de CLI/placeholders) e em seguida conduzir a Fase 2 (Spec 010 + bash kit-bootstrap.sh) para atualizar ~/.vitalia-kit/.</td></tr>
     <tr><td><code>('servido', '72a556ad')</code> (72a556ad)</td><td>Alinhamento plano_execucao_hotfix_spec008_spec009.md com Specs 009/010, criação dos schemas #35-#36 (100% cobertura) e atualização de CONTRATOS_WORKFLOWS_SDD.md e mapa-testes-vitalia-kit.md</td><td align="center"><code>session-end</code></td><td align="center">completed</td><td>27-11-2026 10:42:05(GMT-04:00)</td><td>Executar a Spec 009 no repositório vitalia-kit (HEAD 8ca2398) usando docs/schemas/ (#25-#36), docs/CONTRATOS_WORKFLOWS_SDD.md e docs/handoff-spec-009-determinismo-schemas-camada3-v0.0.1.md, seguida da Spec 010.</td></tr>
@@ -73,10 +76,10 @@ flowchart TD
 ## 🎯 Sessão Ativa em Destaque
 
 - **Máquina:** `servido` (`72a556ad`)
-- **Shard ID:** `72a556ad_05122026100634_0b554e`
-- **Tarefa:** Auditoria pós-SDD Spec 010 no vitalia-kit, correção de {{args}}/P12 e sensor_path_hygiene (.md), e consolidação completa da Fase 3 (Spec 011) no Plano Âncora
-- **Status:** `completed` | **Último Sync:** `05-12-2026 10:06:34(GMT-04:00)`
-- **Próximo Passo (P0):** Concluir a revisão/convergência, commit e bash kit-bootstrap.sh da Spec 011 (specs/011-fechamento-determinismo-zero-legado) no repositório vitalia-kit (working tree sobre 957c163) e sincronizar projetos clientes via vitalia-install-project.
+- **Shard ID:** `72a556ad_05122026130443_db08ae`
+- **Tarefa:** Auditoria integral da Spec 011 em vitalia-kit, hotfix de handoff reverso nos prompts e encadeamento da Fase 4 (Spec 012) em PLANO_ANCORA_CORRECOES_VITALIA_KIT.md
+- **Status:** `completed` | **Último Sync:** `05-12-2026 13:04:43(GMT-04:00)`
+- **Próximo Passo (P0):** Executar bash kit-bootstrap.sh -y (T012) e commit da Spec 011 no repositório vitalia-kit para atualizar ~/.vitalia-kit/, instalar no novo projeto de teste via vitalia-install-project para validação em uso real e, após o teste, retomar a Fase 4 (Spec 012) em PLANO_ANCORA_CORRECOES_VITALIA_KIT.md.
 
 ---
 
@@ -87,6 +90,7 @@ flowchart TD
 
 <br/>
 
+- **`05-12-2026 13:04:43(GMT-04:00)`** — `servido` (`72a556ad_05122026130443_db08ae`): Auditoria integral da Spec 011 em vitalia-kit, hotfix de handoff reverso nos prompts e encadeamento da Fase 4 (Spec 012) em PLANO_ANCORA_CORRECOES_VITALIA_KIT.md *(Próximo: Executar bash kit-bootstrap.sh -y (T012) e commit da Spec 011 no repositório vitalia-kit para atualizar ~/.vitalia-kit/, instalar no novo projeto de teste via vitalia-install-project para validação em uso real e, após o teste, retomar a Fase 4 (Spec 012) em PLANO_ANCORA_CORRECOES_VITALIA_KIT.md.)*
 - **`05-12-2026 10:06:34(GMT-04:00)`** — `servido` (`72a556ad_05122026100634_0b554e`): Auditoria pós-SDD Spec 010 no vitalia-kit, correção de {{args}}/P12 e sensor_path_hygiene (.md), e consolidação completa da Fase 3 (Spec 011) no Plano Âncora *(Próximo: Concluir a revisão/convergência, commit e bash kit-bootstrap.sh da Spec 011 (specs/011-fechamento-determinismo-zero-legado) no repositório vitalia-kit (working tree sobre 957c163) e sincronizar projetos clientes via vitalia-install-project.)*
 - **`30-11-2026 15:16:01(GMT-04:00)`** — `('servido', '72a556ad')` (`72a556ad_30112026151601_42efd8`): Auditoria Pré-Bootstrap pós-Spec 009 do vitalia-kit (HEAD 74307e0), análise de fluxos críticos e reorganização canônica de vitalia-docs/docs/ *(Próximo: No próximo turno no repositório vitalia-kit, executar a Fase 1 de vitalia-docs/docs/PLANO_ANCORA_CORRECOES_VITALIA_KIT.md (corrigir GuardianContextV2._load_session_context(), cmd_consolidate, sensor_path_hygiene.py com .md e ajustes de CLI/placeholders) e em seguida conduzir a Fase 2 (Spec 010 + bash kit-bootstrap.sh) para atualizar ~/.vitalia-kit/.)*
 - **`27-11-2026 10:42:05(GMT-04:00)`** — `('servido', '72a556ad')` (`72a556ad_27112026104205_d2e0a1`): Alinhamento plano_execucao_hotfix_spec008_spec009.md com Specs 009/010, criação dos schemas #35-#36 (100% cobertura) e atualização de CONTRATOS_WORKFLOWS_SDD.md e mapa-testes-vitalia-kit.md *(Próximo: Executar a Spec 009 no repositório vitalia-kit (HEAD 8ca2398) usando docs/schemas/ (#25-#36), docs/CONTRATOS_WORKFLOWS_SDD.md e docs/handoff-spec-009-determinismo-schemas-camada3-v0.0.1.md, seguida da Spec 010.)*
@@ -118,6 +122,8 @@ flowchart TD
 | `72a556ad` | Limpar vitalia-docs/docs/ mantendo 7 documentos canônicos (4 preservados + HISTORICO_EVOLUCAO_SPECS_E_DEFEITOS.md, CONTRATOS_ESTADO_ATUAL_KIT.md e PLANO_ANCORA_CORRECOES_VITALIA_KIT.md). | Centraliza o histórico cronológico, o estado atual e o plano-âncora para o próximo turno no vitalia-kit. |
 | `72a556ad` | Erradicar {{args}} dos 5 TOMLs (architect, clarify, session-start, session-end, session-consolidate) e de CONTRATOS_WORKFLOWS_SDD.md, mantendo quarentena P12 estrita em vitalia_hook_runner.py via guardian_json.session_context.user_input. | Mantém conformidade com OWASP LLM01 (P12) e elimina falhas fail-closed por placeholder literal não resolvido. |
 | `72a556ad` | Unificar os módulos estacionados (3.1/3.2) às 6 lacunas levantadas na auditoria integral dentro da Fase 3 (itens 3.1 a 3.7, Spec 011) de PLANO_ANCORA_CORRECOES_VITALIA_KIT.md. | Assegura fechamento integral de determinismo, schemas, VRSS, P06 e zero legado em um único plano-âncora rastreável. |
+| `72a556ad` | Corrigir antes do bootstrap T012 exclusivamente as chamadas quebradas vitalia_handoff.py create --direction reverse em architect.toml, gp_research.yaml e CONTRATOS_WORKFLOWS_SDD.md, mantendo os demais achados para a Spec 012. | Evita falha imediata ao acionar sub-agentes com handoff reverso durante o teste real de uso do kit sem reabrir o escopo congelado da Spec 011. |
+| `72a556ad` | Encadear a Fase 4 (Spec 012) em vitalia-docs/docs/PLANO_ANCORA_CORRECOES_VITALIA_KIT.md mantendo-a estacionada até a conclusão de T012 e do teste prático em um novo projeto. | Preserva o encadeamento cronológico e permite incorporar feedbacks reais do projeto de teste antes de especificar a Spec 012. |
 </details>
 
 <details>
@@ -142,6 +148,8 @@ flowchart TD
 | `72a556ad` | `KIT` | A quarentena P12 (OWASP LLM01) impede interpolar user_args em guardian.prompt; prompts .toml devem referenciar guardian_json.session_context.user_input em vez de {{args}} literal para não acionar bloqueios fail-closed em CLIs como sdd_architect_mode_classifier.py. | Garante segurança contra prompt injection sem quebrar comandos CLI instruídos nos prompts. |
 | `72a556ad` | `KIT` | Filtros de comentários de código (#, *) não devem ser aplicados a arquivos .md em sensor_path_hygiene.py, pois silenciam vazamentos de caminhos em títulos Markdown e itens de lista com asterisco. | Evita falsos negativos na auditoria de segurança/higiene em documentação e specs. |
 | `72a556ad` | `KIT` | A leitura integral dos 42 módulos de src/ e bin/ revelou 6 lacunas não cobertas por testes unitários mockados: vazamento cross-project em scope local sem project, assinaturas P06 antigas em sensor_tokens_leak.py, get_machine_id() sem .lower() em vrss_exec.py e ausência de re-renderização de README.md no vitalia_tmp_cleanup.py. | Fundamentou a expansão completa da Fase 3 (Spec 011) no PLANO_ANCORA_CORRECOES_VITALIA_KIT.md. |
+| `72a556ad` | `KIT` | A inspeção entre módulos após a Spec 011 revelou vazamento de scope='local' no envelope §11 em GuardianContextV2.build_context(), colisão por id e herança de prev['project'] em _promote_to_catalog(), sobrescrita de múltiplas rejected_url por domain em cmd_record_grounding_decision(), e chamadas quebradas vitalia_handoff.py create --direction reverse sem --source/--target em architect.toml e gp_research.yaml. | Testes unitários isolados em grounding_renderer.py não cobriam a injeção bruta de grounding_domains em GuardianContextV2 nem chamadas textuais em prompts/perfis sem --source/--target. |
+| `72a556ad` | `KIT` | Permanece resíduo adicional fora do backlog original da Spec 011: model_profile em 12 TOMLs e Schema #01, .vitalia/end_payload.json não removido em cmd_end(), linha === COMMAND === sem redação em vrss_exec.py, campo consumed_at não declarado no Schema #04 e risco de TypeError (naive vs tz-aware) em sensor_memory_ledger.parse_vitalia_timestamp(). | Centralizar essas descobertas na Fase 4 de PLANO_ANCORA_CORRECOES_VITALIA_KIT.md evita perda de rastreabilidade enquanto o foco imediato segue para o teste de uso real do kit. |
 </details>
 
 <details>
@@ -162,7 +170,7 @@ flowchart TD
 
 | Categoria | Itens Registrados |
 | :--- | :---: |
-| `context` | 21 |
+| `context` | 24 |
 | `handoffs` | 0 |
 | `diagnostics` | 0 |
 | `research` | 0 |

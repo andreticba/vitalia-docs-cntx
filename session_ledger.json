@@ -1,7 +1,23 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "05-12-2026 10:06:34(GMT-04:00)",
+  "updated_at": "05-12-2026 13:04:43(GMT-04:00)",
   "shards": [
+    {
+      "shard_id": "72a556ad_05122026130443_db08ae",
+      "machine_name": "servido",
+      "machine_id": "72a556ad",
+      "mode": "session-end",
+      "last_sync": "05-12-2026 13:04:43(GMT-04:00)",
+      "task": "Auditoria integral da Spec 011 em vitalia-kit, hotfix de handoff reverso nos prompts e encadeamento da Fase 4 (Spec 012) em PLANO_ANCORA_CORRECOES_VITALIA_KIT.md",
+      "steps": [
+        "Início de sessão (/vitalia-session-start) e restauração do contexto P0 em vitalia-docs",
+        "Auditoria completa do código e schemas modificados/criados na Spec 011 em vitalia-kit contra backlog-defeitos-pos-spec-011.md",
+        "Correção pré-bootstrap das chamadas vitalia_handoff.py create --direction reverse em layers/extensions/architect.toml, layers/profiles/gp_research.yaml, docs/CONTRATOS_WORKFLOWS_SDD.md e teste de regressão em tests/test_spec010_runtime_cli_fixes.py (264 passed)",
+        "Atualização cronológica de docs/PLANO_ANCORA_CORRECOES_VITALIA_KIT.md com o status da Fase 3 e consolidação da Fase 4 (Spec 012) estacionada para discussão pós-teste de uso"
+      ],
+      "next_step": "Executar bash kit-bootstrap.sh -y (T012) e commit da Spec 011 no repositório vitalia-kit para atualizar ~/.vitalia-kit/, instalar no novo projeto de teste via vitalia-install-project para validação em uso real e, após o teste, retomar a Fase 4 (Spec 012) em PLANO_ANCORA_CORRECOES_VITALIA_KIT.md.",
+      "status": "completed"
+    },
     {
       "shard_id": "72a556ad_05122026100634_0b554e",
       "machine_name": "servido",
